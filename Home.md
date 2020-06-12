@@ -1,0 +1,1 @@
+Bienvenue sur le Wiki du Bot du serveur Discord Didaster.
